@@ -74,6 +74,7 @@ A directory of faculty, students, and organizations across UC Berkeley schools e
 |---|---|---|
 | [EECS Security](https://security.cs.berkeley.edu/) | [Dawn Song](https://people.eecs.berkeley.edu/~dawnsong/) | Faculty | 
 | [EECS Security](https://security.cs.berkeley.edu/) |[Vern Paxson](https://www.icsi.berkeley.edu/icsi/people/vern) | Faculty |
+| National Security Innovation Network / Blum Center](https://blumcenter.berkeley.edu/national-security-innovation-with-uc-berkeley/) | Kaitie Penry | Faculty | 
 | [National Security Innovation Society at Berkeley](https://callink.berkeley.edu/organization/nationalsecurity) | TKTK | Student | 
 
 ---
