@@ -23,6 +23,7 @@ A directory of faculty, students, and organizations across UC Berkeley schools e
 |---|---|---|
 | [IIS](https://iis.berkeley.edu/) — Institute of International Studies | [Daniel Sargent](https://history.berkeley.edu/people/daniel-sargent) | Faculty |
 | [MIRTH](https://history.berkeley.edu/) | *(TBD)* | Faculty |
+| [The NextGen Foreign Policy Initiative](https://iis.berkeley.edu/nextgen-foreign-policy-initiative | IIS | Student |
 | [Alexander Hamilton Society](https://www.thehamiltonsociety.org/) | Students | Student |
 
 ---
@@ -63,6 +64,13 @@ A directory of faculty, students, and organizations across UC Berkeley schools e
 |---|---|---|
 | [LBNL](https://www.lbl.gov/) — Lawrence Berkeley National Laboratory | [Karl van Bibber](https://nuc.berkeley.edu/karl-van-bibber/) | Faculty |
 | [NPWG](https://npwg.berkeley.edu/) — Nuclear Policy Working Group | [Bethany Goldblum](https://nuc.berkeley.edu/bethany-goldblum/) | Faculty |
+
+---
+Engineering/Computer Science
+
+| Organization | Person | Role |
+|---|---|---|
+| National Security Innovation Society at Berkeley(https://callink.berkeley.edu/organization/nationalsecurity) | TKTK | Student | 
 
 ---
 
