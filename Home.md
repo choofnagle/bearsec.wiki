@@ -23,7 +23,7 @@ A directory of faculty, students, and organizations across UC Berkeley schools e
 |---|---|---|
 | [IIS](https://iis.berkeley.edu/) — Institute of International Studies | [Daniel Sargent](https://history.berkeley.edu/people/daniel-sargent) | Faculty |
 | [MIRTH](https://history.berkeley.edu/) | *(TBD)* | Faculty |
-| [The NextGen Foreign Policy Initiative](https://iis.berkeley.edu/nextgen-foreign-policy-initiative | IIS | Student |
+| [The NextGen Foreign Policy Initiative](https://iis.berkeley.edu/nextgen-foreign-policy-initiative) | IIS | Student |
 | [Alexander Hamilton Society](https://www.thehamiltonsociety.org/) | Students | Student |
 
 ---
