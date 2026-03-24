@@ -66,7 +66,7 @@ A directory of faculty, students, and organizations across UC Berkeley schools e
 | [NPWG](https://npwg.berkeley.edu/) — Nuclear Policy Working Group | [Bethany Goldblum](https://nuc.berkeley.edu/bethany-goldblum/) | Faculty |
 
 ---
-Engineering/Computer Science
+## Engineering/Computer Science
 
 | Organization | Person | Role |
 |---|---|---|
