@@ -64,7 +64,8 @@ A directory of faculty, students, and organizations across UC Berkeley schools e
 | Organization | Person | Role |
 |---|---|---|
 | [LBNL](https://www.lbl.gov/) — Lawrence Berkeley National Laboratory | [Karl van Bibber](https://nuc.berkeley.edu/karl-van-bibber/) | Faculty |
-| [NPWG](https://npwg.berkeley.edu/) — Nuclear Policy Working Group | [Bethany Goldblum](https://nuc.berkeley.edu/bethany-goldblum/) | Faculty | [NSSC](https://nssc.berkeley.edu/) — Nuclear Science & Security Consortium — Nuclear Policy Working Group | [Bethany Goldblum](https://nuc.berkeley.edu/bethany-goldblum/) | Faculty |
+| [NPWG](https://npwg.berkeley.edu/) — Nuclear Policy Working Group | [Bethany Goldblum](https://nuc.berkeley.edu/bethany-goldblum/) | Faculty | 
+| [NSSC](https://nssc.berkeley.edu/) — Nuclear Science & Security Consortium — Nuclear Policy Working Group | [Bethany Goldblum](https://nuc.berkeley.edu/bethany-goldblum/) | Faculty |
 
 ---
 ## Engineering/Computer Science
@@ -72,7 +73,7 @@ A directory of faculty, students, and organizations across UC Berkeley schools e
 | Organization | Person | Role |
 |---|---|---|
 | [EECS Security](https://security.cs.berkeley.edu/) | [Dawn Song](https://people.eecs.berkeley.edu/~dawnsong/) | Faculty | 
-|[EECS Security](https://security.cs.berkeley.edu/) |[Vern Paxson](https://www.icsi.berkeley.edu/icsi/people/vern) | Faculty |
+| [EECS Security](https://security.cs.berkeley.edu/) |[Vern Paxson](https://www.icsi.berkeley.edu/icsi/people/vern) | Faculty |
 | [National Security Innovation Society at Berkeley](https://callink.berkeley.edu/organization/nationalsecurity) | TKTK | Student | 
 
 ---
