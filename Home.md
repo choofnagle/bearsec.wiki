@@ -13,6 +13,7 @@ A directory of faculty, students, and organizations across UC Berkeley schools e
 | [BRSL](https://gspp.berkeley.edu/research/brsl) — Berkeley Risk and Security Lab | [Andrew Reddie](https://gspp.berkeley.edu/faculty-and-impact/faculty/andrew-reddie) | Faculty |
 | [BRSL](https://gspp.berkeley.edu/research/brsl) | [Jeff Fields](https://gspp.berkeley.edu/faculty-and-impact/faculty/jeff-fields) | Faculty |
 | [BISG](https://gspp.berkeley.edu/) | [Janet Napolitano](https://en.wikipedia.org/wiki/Janet_Napolitano) | Faculty |
+| Hacking for Defense Course | TKTK | TKTK |
 | TBD | Sean | Student |
 
 ---
@@ -63,14 +64,16 @@ A directory of faculty, students, and organizations across UC Berkeley schools e
 | Organization | Person | Role |
 |---|---|---|
 | [LBNL](https://www.lbl.gov/) — Lawrence Berkeley National Laboratory | [Karl van Bibber](https://nuc.berkeley.edu/karl-van-bibber/) | Faculty |
-| [NPWG](https://npwg.berkeley.edu/) — Nuclear Policy Working Group | [Bethany Goldblum](https://nuc.berkeley.edu/bethany-goldblum/) | Faculty |
+| [NPWG](https://npwg.berkeley.edu/) — Nuclear Policy Working Group | [Bethany Goldblum](https://nuc.berkeley.edu/bethany-goldblum/) | Faculty | [NSSC](https://nssc.berkeley.edu/) — Nuclear Science & Security Consortium — Nuclear Policy Working Group | [Bethany Goldblum](https://nuc.berkeley.edu/bethany-goldblum/) | Faculty |
 
 ---
 ## Engineering/Computer Science
 
 | Organization | Person | Role |
 |---|---|---|
-| National Security Innovation Society at Berkeley(https://callink.berkeley.edu/organization/nationalsecurity) | TKTK | Student | 
+| [EECS Security](https://security.cs.berkeley.edu/) | [Dawn Song](https://people.eecs.berkeley.edu/~dawnsong/) | Faculty | 
+|[EECS Security](https://security.cs.berkeley.edu/) |[Vern Paxson](https://www.icsi.berkeley.edu/icsi/people/vern) | Faculty |
+| [National Security Innovation Society at Berkeley](https://callink.berkeley.edu/organization/nationalsecurity) | TKTK | Student | 
 
 ---
 
