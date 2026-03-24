@@ -1,0 +1,94 @@
+Welcome to the bearsec wiki!
+
+# UC Berkeley National Security Network
+
+A directory of faculty, students, and organizations across UC Berkeley schools engaged in national security, defense policy, and related research.
+
+---
+
+## Goldman School of Public Policy
+
+| Organization | Person | Role |
+|---|---|---|
+| [BRSL](https://gspp.berkeley.edu/research/brsl) — Berkeley Risk and Security Lab | [Andrew Reddie](https://gspp.berkeley.edu/faculty-and-impact/faculty/andrew-reddie) | Faculty |
+| [BRSL](https://gspp.berkeley.edu/research/brsl) | [Jeff Fields](https://gspp.berkeley.edu/faculty-and-impact/faculty/jeff-fields) | Faculty |
+| [BISG](https://gspp.berkeley.edu/) | [Janet Napolitano](https://en.wikipedia.org/wiki/Janet_Napolitano) | Faculty |
+| TBD | Sean | Student |
+
+---
+
+## Department of History
+
+| Organization | Person | Role |
+|---|---|---|
+| [IIS](https://iis.berkeley.edu/) — Institute of International Studies | [Daniel Sargent](https://history.berkeley.edu/people/daniel-sargent) | Faculty |
+| [MIRTH](https://history.berkeley.edu/) | *(TBD)* | Faculty |
+| [Alexander Hamilton Society](https://www.thehamiltonsociety.org/) | Students | Student |
+
+---
+
+## Haas School of Business
+
+| Organization | Person | Role |
+|---|---|---|
+| DDU | Haas Students | Student |
+
+---
+
+## School of Law
+
+| Organization | Person | Role |
+|---|---|---|
+| [BCLT](https://www.law.berkeley.edu/research/bclt/) — Berkeley Center for Law & Technology | [Chris Hoofnagle](https://www.law.berkeley.edu/our-faculty/faculty-profiles/chris-jay-hoofnagle/) | Faculty |
+| [Public Law & Policy Program](https://www.law.berkeley.edu/academics/programs-of-study/public-law-policy/) | [John Yoo](https://en.wikipedia.org/wiki/John_Yoo) | Faculty |
+| [Miller Institute](https://millerinstitute.berkeley.edu/) | [Elena Chachko](https://www.law.berkeley.edu/our-faculty/faculty-profiles/elena-chachko/) | Faculty |
+| — | Kim | Student |
+| — | Nathan | Student |
+
+---
+
+## Department of Political Science
+
+| Organization | Person | Role |
+|---|---|---|
+| [BASC](https://basc.berkeley.edu/) — Berkeley APEC Study Center | [Vinod Aggarwal](https://polisci.berkeley.edu/people/person/vinod-aggarwal) | Faculty |
+| [Helen Diller Institute](https://jewishstudies.berkeley.edu/) | [Ron Hassner](https://polisci.berkeley.edu/people/person/ron-hassner) | Faculty |
+| — | [Marika Landau-Wells](https://polisci.berkeley.edu/people/person/marika-landau-wells) | Faculty |
+
+---
+
+## Department of Nuclear Engineering
+
+| Organization | Person | Role |
+|---|---|---|
+| [LBNL](https://www.lbl.gov/) — Lawrence Berkeley National Laboratory | [Karl van Bibber](https://nuc.berkeley.edu/karl-van-bibber/) | Faculty |
+| [NPWG](https://npwg.berkeley.edu/) — Nuclear Policy Working Group | [Bethany Goldblum](https://nuc.berkeley.edu/bethany-goldblum/) | Faculty |
+
+---
+
+## School of Information (I School)
+
+| Organization | Person | Role |
+|---|---|---|
+| [Cyber Clinic](https://cyberclinic.ischool.berkeley.edu/) | [Elijah Baucom](https://www.ischool.berkeley.edu/people/elijah-baucom) | Faculty |
+
+---
+
+## Lawrence Berkeley National Laboratory
+
+| Organization | Person | Role |
+|---|---|---|
+| [BASC](https://basc.berkeley.edu/) | [Vinod Aggarwal](https://polisci.berkeley.edu/people/person/vinod-aggarwal) | Faculty |
+
+---
+
+## Military Affiliates
+
+| Unit | Person | Role |
+|---|---|---|
+| [ROTCs](https://military.berkeley.edu/) | *(TBD)* | — |
+| Veterans Club | *(members)* | Student |
+
+---
+
+*Links marked with organizational homepages should be updated with individual profile pages as they become available. Entries marked TBD or TKTK are placeholders pending confirmation.*
