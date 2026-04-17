@@ -44,6 +44,7 @@ A directory of faculty, students, and organizations across UC Berkeley schools e
 | [BCLT](https://www.law.berkeley.edu/research/bclt/) — Berkeley Center for Law & Technology | [Chris Hoofnagle](https://www.law.berkeley.edu/our-faculty/faculty-profiles/chris-jay-hoofnagle/) | Faculty |
 | [Public Law & Policy Program](https://www.law.berkeley.edu/academics/programs-of-study/public-law-policy/) | [John Yoo](https://en.wikipedia.org/wiki/John_Yoo) | Faculty |
 | [Miller Institute](https://millerinstitute.berkeley.edu/) | [Elena Chachko](https://www.law.berkeley.edu/our-faculty/faculty-profiles/elena-chachko/) | Faculty |
+| [Human Rights Center](https://humanrights.berkeley.edu/) | [Alexa Koenig](https://www.law.berkeley.edu/our-faculty/faculty-profiles/alexa-koenig/#tab_profile) | Faculty |
 | — | Kim | Student |
 | — | Nathan | Student |
 
