@@ -34,7 +34,7 @@ A directory of faculty, students, and organizations across UC Berkeley schools e
 | Organization | Person | Role |
 |---|---|---|
 | DDU | Haas Students | Student |
-
+|  | Jon Metzler | Faculty |
 ---
 
 ## School of Law
